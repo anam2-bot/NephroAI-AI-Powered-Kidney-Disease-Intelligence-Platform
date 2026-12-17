@@ -1,0 +1,26 @@
+{
+  "dataset_records": 400,
+  "dataset_columns": 25,
+  "trained_models_count": 3,
+  "best_model_name": "Random Forest Classifier",
+  "best_model_accuracy_pct": 100.0,
+  "model_accuracies_pct": {
+    "Random Forest Classifier": 100.0,
+    "Gradient Boosting Classifier": 98.75,
+    "Logistic Regression": 100.0
+  },
+  "feature_cols": [
+    "age",
+    "bp",
+    "bgr",
+    "bu",
+    "sc",
+    "sod",
+    "pot",
+    "hemo",
+    "al",
+    "htn",
+    "dm"
+  ],
+  "trained_with_sklearn": "1.4.0"
+}

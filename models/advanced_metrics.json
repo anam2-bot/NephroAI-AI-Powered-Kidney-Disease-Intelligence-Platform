@@ -1,0 +1,265 @@
+{
+  "version_tag": "v20261217_095224",
+  "trained_at_utc": "2026-12-17T09:52:24.445641+00:00",
+  "dataset_rows": 400,
+  "feature_count": 24,
+  "numeric_features": [
+    "age",
+    "bp",
+    "sg",
+    "al",
+    "su",
+    "bgr",
+    "bu",
+    "sc",
+    "sod",
+    "pot",
+    "hemo",
+    "pcv",
+    "wc",
+    "rc"
+  ],
+  "categorical_features": [
+    "rbc",
+    "pc",
+    "pcc",
+    "ba",
+    "htn",
+    "dm",
+    "cad",
+    "appet",
+    "pe",
+    "ane"
+  ],
+  "cv_folds": 5,
+  "feature_selection_enabled": true,
+  "probability_calibration_enabled": true,
+  "xgboost_native": true,
+  "best_model_name": "XGBoost",
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 100.0,
+      "precision": 100.0,
+      "recall": 100.0,
+      "sensitivity": 100.0,
+      "specificity": 100.0,
+      "f1_score": 100.0,
+      "roc_auc": 100.0,
+      "cv_roc_auc": 100.0,
+      "brier_score": 0.0016,
+      "confusion_matrix": {
+        "tn": 30,
+        "fp": 0,
+        "fn": 0,
+        "tp": 50
+      },
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.02,
+          1.0,
+          1.0
+        ]
+      },
+      "best_params": {
+        "clf__C": "0.5"
+      },
+      "calibrated": true
+    },
+    "Random Forest": {
+      "accuracy": 100.0,
+      "precision": 100.0,
+      "recall": 100.0,
+      "sensitivity": 100.0,
+      "specificity": 100.0,
+      "f1_score": 100.0,
+      "roc_auc": 100.0,
+      "cv_roc_auc": 100.0,
+      "brier_score": 0.0004,
+      "confusion_matrix": {
+        "tn": 30,
+        "fp": 0,
+        "fn": 0,
+        "tp": 50
+      },
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.5333,
+          0.6333,
+          0.6667,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.34,
+          0.4,
+          0.44,
+          0.54,
+          0.58,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "best_params": {
+        "clf__n_estimators": "120",
+        "clf__min_samples_split": "4",
+        "clf__max_depth": "10"
+      },
+      "calibrated": true
+    },
+    "Gradient Boosting": {
+      "accuracy": 100.0,
+      "precision": 100.0,
+      "recall": 100.0,
+      "sensitivity": 100.0,
+      "specificity": 100.0,
+      "f1_score": 100.0,
+      "roc_auc": 100.0,
+      "cv_roc_auc": 99.58,
+      "brier_score": 0.0008,
+      "confusion_matrix": {
+        "tn": 30,
+        "fp": 0,
+        "fn": 0,
+        "tp": 50
+      },
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.1667,
+          0.9667,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.02,
+          0.06,
+          0.88,
+          0.94,
+          0.98,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "best_params": {
+        "clf__n_estimators": "160",
+        "clf__max_depth": "2",
+        "clf__learning_rate": "0.05"
+      },
+      "calibrated": true
+    },
+    "XGBoost": {
+      "accuracy": 100.0,
+      "precision": 100.0,
+      "recall": 100.0,
+      "sensitivity": 100.0,
+      "specificity": 100.0,
+      "f1_score": 100.0,
+      "roc_auc": 100.0,
+      "cv_roc_auc": 100.0,
+      "brier_score": 0.0004,
+      "confusion_matrix": {
+        "tn": 30,
+        "fp": 0,
+        "fn": 0,
+        "tp": 50
+      },
+      "roc_curve": {
+        "fpr": [
+          0.0,
+          0.0,
+          0.0,
+          0.8,
+          0.8667,
+          0.9,
+          0.9667,
+          1.0
+        ],
+        "tpr": [
+          0.0,
+          0.04,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "best_params": {
+        "clf__n_estimators": "160",
+        "clf__max_depth": "3",
+        "clf__learning_rate": "0.05"
+      },
+      "calibrated": true
+    }
+  },
+  "ref_medians": {
+    "age": 51.0,
+    "bp": 82.0,
+    "sg": 1.015,
+    "al": 1.0,
+    "su": 0.0,
+    "bgr": 134.0,
+    "bu": 51.150000000000006,
+    "sc": 1.89,
+    "sod": 137.25,
+    "pot": 4.6,
+    "hemo": 11.55,
+    "pcv": 36.0,
+    "wc": 8596.0,
+    "rc": 4.1
+  },
+  "ref_stds": {
+    "age": 14.1986232168446,
+    "bp": 13.541401452269852,
+    "sg": 0.006576949869998753,
+    "al": 1.6148525705002952,
+    "su": 1.3985550088761847,
+    "bgr": 74.25282337390858,
+    "bu": 44.45019856787317,
+    "sc": 2.4865991863030286,
+    "sod": 5.92332763291591,
+    "pot": 0.9408518450624236,
+    "hemo": 2.698179009023223,
+    "pcv": 8.116005993808534,
+    "wc": 2683.2588438518796,
+    "rc": 0.8834555067716433
+  },
+  "ref_modes": {
+    "rbc": "normal",
+    "pc": "normal",
+    "pcc": "notpresent",
+    "ba": "notpresent",
+    "htn": "yes",
+    "dm": "no",
+    "cad": "no",
+    "appet": "good",
+    "pe": "no",
+    "ane": "no"
+  }
+}
